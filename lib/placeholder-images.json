@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-security-guards",
+      "description": "Blurred image of two security guards standing in a modern building lobby.",
+      "imageUrl": "https://images.unsplash.com/photo-1485230405346-71acb9518d9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzZWN1cml0eSUyMGd1YXJkc3xlbnwwfHx8fDE3NTg4MzE5OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "security guards"
+    }
+  ]
+}
